@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-05T23:15:39.115Z",
+  "slug": "potsticker",
+  "name": "psdb",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Restaurants",
+    "niche": "restaurants",
+    "group": "Food & hospitality"
+  },
+  "contact": {
+    "phone": "+6434200376",
+    "email": "hello@potsticker.nz",
+    "address": "144 Lichfield St, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/756804627665060",
+    "instagram": "https://www.instagram.com/potstickerdumplingbar"
+  },
+  "about": {
+    "overview": "We started with researching what it took to make the world’s best dumplings by travelling to Michelin Star restaurant Din Tai Fung and Shanghai, and then found our very own “dumpling master” to join our team after having run his own dumpling bar in Shanghai for 30 years.",
+    "tagline": "Home | psdb",
+    "services": [
+      "OBSESSED WITH DUMPLINGS",
+      "DUMPLING PARTIES",
+      "THE COLOMBO",
+      "POT STICKER POPLAR",
+      "(DUMPLING HQ)"
+    ]
+  },
+  "before": {
+    "url": "https://www.potsticker.nz/",
+    "domain": "potsticker.nz",
+    "finalUrl": "https://www.potsticker.nz/",
+    "title": "Home | psdb",
+    "pages": 7,
+    "score": 41,
+    "assessedAt": "2026-12-05T11:06:56.114Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "stale-copyright",
+        "title": "Looks out of date",
+        "evidence": "Footer copyright reads 2019, 7 years ago."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/psdb/",
+    "repoUrl": "https://github.com/tova-studio/psdb",
+    "generator": "claude",
+    "accent": "#116dff",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-05T23:15:39.115Z"
+  }
+}
